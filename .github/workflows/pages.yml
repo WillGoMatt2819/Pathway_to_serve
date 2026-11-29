@@ -3,7 +3,7 @@ name: Deploy GitHub Pages
 on:
   push:
     branches:
-      - willgendron-png-publish-pathway-to-serve
+      - main
   workflow_dispatch:
 
 permissions:
